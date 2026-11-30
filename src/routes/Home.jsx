@@ -1,6 +1,6 @@
-import React from 'react'
 import SEO from '../components/SEO';
-import Hero from '../page-sections/Hero';
+import Hero from '../page-sections/Home/Hero';
+import Services from '../page-sections/Home/Services';
 
 const Home = () => {
     return (
@@ -12,8 +12,8 @@ const Home = () => {
                 breadcrumbs={[{ name: "Home", url: "https://nexgenauto.ng" }]}
             />
             <Hero />
-            {/* 
             <Services />
+            {/* 
             <About />
             <Testimonials />
             <Team />

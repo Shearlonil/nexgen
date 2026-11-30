@@ -12,10 +12,10 @@ const Images = {
 	// tools1: new URL("./Imgs/tools.jpg", import.meta.url).href,
 	// tools2: new URL("./Imgs/tools 1.jpg", import.meta.url).href,
 	// tools3: new URL("./Imgs/tools 2.jpg", import.meta.url).href,
-	// workplace_1: new URL("./Imgs/workplace_1.jpg", import.meta.url).href,
-	// workplace_2: new URL("./Imgs/workplace_2.jpg", import.meta.url).href,
-	// workplace_3: new URL("./Imgs/workplace_3.jpg", import.meta.url).href,
-	// workplace_4: new URL("./Imgs/workplace_4.jpg", import.meta.url).href,
+	workplace_1: new URL("./Imgs/workplace_1.jpg", import.meta.url).href,
+	workplace_2: new URL("./Imgs/workplace_2.jpg", import.meta.url).href,
+	workplace_3: new URL("./Imgs/workplace_3.jpg", import.meta.url).href,
+	workplace_4: new URL("./Imgs/workplace_4.jpg", import.meta.url).href,
 };
 
 export default Images;

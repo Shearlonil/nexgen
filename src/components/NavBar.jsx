@@ -14,7 +14,7 @@ const NavBar = () => {
     ];
     
     return (
-        <nav className="navbar md:navbar-expand bg-white">
+        <nav className="navbar md:navbar-expand bg-white sticky-top">
             <div className="container">
                 <Link to="/">
                     <img src={Images.logo} alt="Logo" width={"100px"} height={"60px"} />

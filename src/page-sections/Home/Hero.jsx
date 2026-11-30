@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
-import BubbleButton from "../components/BubbleButton";
-import Images from "../assets/Images";
-import CustomCarousel from "../components/CustomCarousel";
+import BubbleButton from "../../components/BubbleButton";
+import Images from "../../assets/Images";
+import CustomCarousel from "../../components/CustomCarousel";
 
 const heroImages = [Images.heroImage1, Images.heroImage2, Images.heroImage3, Images.heroImage4, Images.heroImage5];
 
