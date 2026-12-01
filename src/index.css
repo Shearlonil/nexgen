@@ -72,6 +72,10 @@
         -moz-osx-font-smoothing: grayscale;
     }
 
+    .bg-gray-50 {
+        background-color: rgb(249, 250, 251);
+    }
+
     .text-purple {
         color: var(--color-primary);
     }

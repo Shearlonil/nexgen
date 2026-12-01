@@ -1,4 +1,5 @@
 import SEO from '../components/SEO';
+import About from '../page-sections/Home/About';
 import Hero from '../page-sections/Home/Hero';
 import Services from '../page-sections/Home/Services';
 
@@ -13,8 +14,8 @@ const Home = () => {
             />
             <Hero />
             <Services />
-            {/* 
             <About />
+            {/* 
             <Testimonials />
             <Team />
             <FAQ />

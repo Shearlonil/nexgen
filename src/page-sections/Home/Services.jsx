@@ -34,18 +34,6 @@ export default function Services() {
                                     </Link>
                                 </div>
                             </div>
-                            {/* <div className="img-container">
-                                <img src={service.image} alt={service.category} className="w-100 h-100" loading="lazy" width="400" height="300" />
-                            </div>
-                            <div className="p-3 lg:p-4 flex-column flex-grow-1">
-                                <h3 className="fs-5 fs-lg-lg fs-xl-xl fw-semibold mb-3">{service.title}</h3>
-                                <p className="text-body-secondary fs-6 lg:fs-base lh-base mb-6 flex-grow-1">
-                                    {service.description}
-                                </p>
-                                <Link to="/contact">
-                                    <BubbleButton variant="primary" className="w-100">Book Now</BubbleButton>
-                                </Link>
-                            </div> */}
                         </div>
                     ))}
                 </div>

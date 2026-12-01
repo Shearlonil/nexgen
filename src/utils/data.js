@@ -4,12 +4,6 @@ const serviceImages = [Images.workplace_1, Images.workplace_2, Images.workplace_
 
 export const services = [
     {
-        category: "Diagnostics",
-        title: "Computer Diagnostic Analysis",
-        description: "State-of-the-art equipment reads your vehicle's computer systems to pinpoint issues with precision.",
-        image: Images.workplace_1,
-    },
-    {
         category: "Engine",
         title: "Complete Engine Services",
         description: "From routine tune-ups to complete rebuilds, our certified technicians handle all engine repairs.",
@@ -25,19 +19,25 @@ export const services = [
         category: "Maintenance",
         title: "Oil & Lube Service",
         description: "Premium oil change service with complimentary multi-point inspection.",
-        image: Images.workplace_4,
+        image: Images.workplace_6,
     },
     {
-        category: "Electrical",
-        title: "Advanced Electrical Systems",
-        description: "Expert diagnosis and repair of complex electrical issues including battery, alternator, and wiring.",
-        image: Images.workplace_1,
+        category: "CNG",
+        title: "CNG System Services",
+        description: "Specialized maintenance and repair for Compressed Natural Gas systems in vehicles.",
+        image: Images.workplace_5,
     },
     {
         category: "Wheels",
         title: "Tire & Alignment Services",
         description: "Precision wheel alignment and balancing services with premium tire brands.",
-        image: Images.workplace_2,
+        image: Images.workplace_7,
+    },
+    {
+        category: "Diagnostics",
+        title: "Computer Diagnostic Analysis",
+        description: "State-of-the-art equipment reads your vehicle's computer systems to pinpoint issues with precision.",
+        image: Images.car_diagnostic_tool,
     },
 ];
 
