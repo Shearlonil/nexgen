@@ -4,6 +4,12 @@ const serviceImages = [Images.workplace_1, Images.workplace_2, Images.workplace_
 
 export const services = [
     {
+        category: "Wheels",
+        title: "Tire & Alignment Services",
+        description: "Precision wheel alignment and balancing services with premium tire brands.",
+        image: Images.workplace_7,
+    },
+    {
         category: "Engine",
         title: "Complete Engine Services",
         description: "From routine tune-ups to complete rebuilds, our certified technicians handle all engine repairs.",
@@ -26,12 +32,6 @@ export const services = [
         title: "CNG System Services",
         description: "Specialized maintenance and repair for Compressed Natural Gas systems in vehicles.",
         image: Images.workplace_5,
-    },
-    {
-        category: "Wheels",
-        title: "Tire & Alignment Services",
-        description: "Precision wheel alignment and balancing services with premium tire brands.",
-        image: Images.workplace_7,
     },
     {
         category: "Diagnostics",

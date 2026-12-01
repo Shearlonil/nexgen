@@ -2,6 +2,7 @@ import SEO from '../components/SEO';
 import About from '../page-sections/Home/About';
 import Hero from '../page-sections/Home/Hero';
 import Services from '../page-sections/Home/Services';
+import Testimonials from '../page-sections/Home/Testimonials';
 
 const Home = () => {
     return (
@@ -15,8 +16,8 @@ const Home = () => {
             <Hero />
             <Services />
             <About />
-            {/* 
             <Testimonials />
+            {/* 
             <Team />
             <FAQ />
             <CTA /> */}

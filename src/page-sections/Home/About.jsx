@@ -9,7 +9,7 @@ export default function About() {
             <div className="container">
                 <div className="row d-flex justify-content-center align-items-center">
                     {/* Image */}
-                    <div className="md:col-6 sm:col-12 mb-6 md:mb-0">
+                    <div className="md:col-12 lg:col-6 sm:col-12 mb-6 md:mb-0">
                         <div className="p-5">
                             <div className="flex justify-center">
                                 <div className="img-container">
@@ -19,23 +19,23 @@ export default function About() {
                         </div>
                     </div>
                     {/* Content */}
-                    <div className="md:col-6 sm:col-12">
+                    <div className="md:col-12 lg:col-6 sm:col-12">
                         <div className="p-5">
                             <div className="section-badge">About Us</div>
 
                             <h2 className="section-title mb-6 lg:mb-8">
                                 Where Technology Meets
                                 <br />
-                                <span className="text-purple-600">Craftsmanship</span>
+                                <span className="text-purple">Craftsmanship</span>
                             </h2>
 
-                            <p className="text-gray-600 text-base lg:text-lg xl:text-xl mb-4 lg:mb-6 leading-relaxed">
+                            <p className="fw-lighter">
                                 Founded in 2009, Nexgen has grown from a small family garage
                                 to a state-of-the-art facility serving thousands of satisfied customers
                                 throughout Ogun State and beyond.
                             </p>
 
-                            <p className="text-gray-600 text-base lg:text-lg xl:text-xl mb-6 lg:mb-8 leading-relaxed">
+                            <p className="fw-lighter">
                                 Our certified technicians combine dealer-level expertise
                                 with honest, transparent service. We invest in continuous training
                                 and the latest diagnostic equipment to ensure your vehicle receives
