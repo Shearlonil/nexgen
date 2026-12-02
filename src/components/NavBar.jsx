@@ -8,7 +8,7 @@ import Images from "../assets/Images";
 import { navLinks } from "../utils/data";
 
 const NavBar = () => {
-    // const location = useLocation();
+    const location = useLocation();
     const [isOpen, setIsOpen] = useState(false);
     const drawerRef = useRef(null);
     
