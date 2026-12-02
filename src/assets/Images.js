@@ -8,6 +8,7 @@ const Images = {
 	heroImage4: new URL("./Imgs/hero_4.jpg", import.meta.url).href,
 	heroImage5: new URL("./Imgs/hero_5.jpg", import.meta.url).href,
 	values: new URL("./Imgs/values.jpg", import.meta.url).href,
+	madam_ceo: new URL("./Imgs/madam_ceo.jpg", import.meta.url).href,
 	// engineer: new URL("./Imgs/engineer.JPG", import.meta.url).href,
 	// tools1: new URL("./Imgs/tools.jpg", import.meta.url).href,
 	// tools2: new URL("./Imgs/tools 1.jpg", import.meta.url).href,

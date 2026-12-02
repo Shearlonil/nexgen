@@ -17,7 +17,7 @@ const Hero = () => {
                         <h1 className="section-title mb-4 lg:mb-6">
                             Premium Auto
                             <br />
-                            <span className="text-purple">Care & Service</span>
+                            <span className="text-purple-600">Care & Service</span>
                         </h1>
 
                         <p className="mb-6 lg:mb-8">

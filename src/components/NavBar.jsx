@@ -1,39 +1,64 @@
+import { useEffect, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
+import Drawer from 'bootstrap/js/dist/drawer'; // Import the specific module to avoid side-effect issues
 
 import BubbleButton from "./BubbleButton";
 
 import Images from "../assets/Images";
+import { navLinks } from "../utils/data";
 
 const NavBar = () => {
-
-    const navLinks = [
-        { name: "Home", href: "/" },
-        { name: "Services", href: "/services" },
-        { name: "About", href: "/about" },
-        { name: "Contact", href: "/contact" },
-    ];
+    // const location = useLocation();
+    const [isOpen, setIsOpen] = useState(false);
+    const drawerRef = useRef(null);
     
+    useEffect(() => {
+        const el = drawerRef.current;
+        if (!el) return;
+
+        const drawer = Drawer.getOrCreateInstance(el);
+
+        // Sync React state if the user closes the drawer via Escape, backdrop click, or swipe
+        const handleHidden = () => setIsOpen(false);
+        el.addEventListener('hidden.bs.drawer', handleHidden);
+
+        if (isOpen) {
+            drawer.show();
+        } else {
+            drawer.hide();
+        }
+
+        return () => {
+            el.removeEventListener('hidden.bs.drawer', handleHidden);
+        };
+    }, [isOpen]);
+
+    const closeNavbar = async () => {
+        setIsOpen(false);
+    };
+
     return (
         <nav className="navbar md:navbar-expand bg-white sticky-top">
             <div className="container">
                 <Link to="/">
                     <img src={Images.logo} alt="Logo" width={"100px"} height={"60px"} />
                 </Link>
-                <button className="btn-icon navbar-toggler fg-black" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                <button onClick={() => setIsOpen(true)} className="btn-icon navbar-toggler fg-black" type="button" aria-controls="navbarDrawer" aria-label="Toggle navigation">
                     <span className="navbar-toggler-icon" aria-hidden="true"></span>
                 </button>
-                <dialog className="drawer drawer-end bg-white fg-black" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+                <dialog ref={drawerRef} className="drawer drawer-end bg-white fg-black" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
                     <div className="drawer-header">
                         <h5 className="drawer-title" id="navbarDrawerLabel">Menu</h5>
                         <button type="button" className="btn-close fg-black" data-bs-dismiss="drawer" aria-label="Close"></button>
                     </div>
                     <div className="drawer-body mb-2 md:mb-0">
-                        <ul className="nav navbar-nav sm:me-auto sm:ms-auto">
+                        <ul className="nav navbar-nav md:me-auto md:ms-auto">
                             {navLinks.map((link) => (
                                 <span className="nav-item" key={link.name}>
                                     <Link
+                                        onClick={() => setIsOpen(false)}
                                         to={link.href}
-                                        className={`nav-link text-sm font-medium fg-black transition-colors ${
+                                        className={`nav-link fs-xs font-medium fg-black transition-colors ${
                                         location.pathname === link.href
                                             ? "text-purple-dark fw-bold"
                                             : "text-gray hover:text-purple"
@@ -44,19 +69,20 @@ const NavBar = () => {
                                 </span>
                             ))}
                         </ul>
-                        <div>
-                            {/* <Link
+                        <div className="d-flex nav-buttons align-items-center gap-4 mb-4">
+                            <Link
                                 to="/login"
-                                className="w-full text-center py-3 px-6 border-2 border-gray-300 text-gray-700 font-medium rounded-full hover:bg-gray-50 transition-colors"
-                                onClick={() => setMobileMenuOpen(false)}
+                                className="nav-link login-button py-3 px-6 border-2 rounded-full hover:bg-gray-50 transition-colors sm:w-100"
+                                onClick={() => setIsOpen(false)}
                             >
                                 Login
-                            </Link> */}
+                            </Link>
                             <Link
                                 to="/signup"
-                                // onClick={() => setMobileMenuOpen(false)}
+                                className="create-account-button"
+                                onClick={() => setIsOpen(false)}
                             >
-                                <BubbleButton variant="primary" className="w-100">
+                                <BubbleButton variant="primary" className="create-account-button">
                                     Create Account
                                 </BubbleButton>
                             </Link>

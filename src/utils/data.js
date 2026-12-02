@@ -65,3 +65,67 @@ export const aboutValues = [
         description: "Consistent, dependable service you can count on. Your vehicle is in trustworthy hands with us.",
     },
 ];
+
+export const testimonials = [
+    {
+        name: "Chukwuma Okafor",
+        location: "Abeokuta, Ogun State",
+        content: "Best auto repair shop in Ogun State! They fixed my BMW when three other mechanics couldn't. Transparent pricing and honest service.",
+        rating: 5,
+    },
+    {
+        name: "Funmilayo Adeyemi",
+        location: "Ijebu Ode, Ogun State",
+        content: "Finally found a mechanic I can trust. They explain everything clearly and don't try to upsell unnecessary services.",
+        rating: 5,
+    },
+    {
+        name: "Ibrahim Musa",
+        location: "Sagamu, Ogun State",
+        content: "Professional service from start to finish. The team diagnosed my engine issue quickly and had it fixed within 2 days.",
+        rating: 5,
+    },
+    {
+        name: "Blessing Okonkwo",
+        location: "Ota, Ogun State",
+        content: "I've been bringing my cars here for 3 years. They're always honest about what needs immediate attention vs what can wait.",
+        rating: 5,
+    },
+];
+
+export const team = [
+    { name: "Oluwaseun Adebayo", role: "Founder & Lead Technician", image: Images.madam_ceo },
+    { name: "Chidinma Okeke", role: "Service Manager", image: Images.heroImage2 },
+    { name: "Yusuf Ibrahim", role: "Senior Mechanic", image: Images.heroImage3 },
+    { name: "Toluwalase Adeyemi", role: "Electrical Specialist", image: Images.heroImage4 },
+];
+
+export const faqs = [
+    {
+        question: "Do you provide free estimates?",
+        answer: "Yes! We provide complimentary estimates for all services. After our initial inspection, we'll provide a detailed written estimate explaining all necessary repairs, recommended services, and optional maintenance. We never perform additional work without your explicit approval.",
+    },
+    {
+        question: "What types of vehicles do you service?",
+        answer: "We service all makes and models including Toyota, Honda, Lexus, BMW, Mercedes-Benz, Audi, Hyundai, Kia, and more. Our technicians are trained to work on everything from economy cars to luxury vehicles, hybrids, and SUVs.",
+    },
+    {
+        question: "What warranty do you offer on repairs?",
+        answer: "We stand behind our work with a comprehensive 24-month / 24,000-mile warranty on parts and labor. Some services like oil changes come with our satisfaction guarantee. We also honor most manufacturer warranties.",
+    },
+    {
+        question: "How far in advance should I book an appointment?",
+        answer: "We recommend booking 1-2 weeks in advance for routine maintenance and 2-3 weeks for major repairs. However, we reserve same-day and next-day appointments for urgent issues. Call us and we'll do our best to accommodate you.",
+    },
+    {
+        question: "What payment methods do you accept?",
+        answer: "We accept bank transfer, POS/debit cards, cash, and online payments. We also offer flexible payment plans for major repairs through our partnership with Nigerian financial institutions.",
+    },
+];
+
+export const navLinks = [
+    { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
+    { name: "About", href: "/about" },
+    { name: "Contact", href: "/contact" },
+];

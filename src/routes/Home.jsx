@@ -1,7 +1,10 @@
 import SEO from '../components/SEO';
 import About from '../page-sections/Home/About';
+import CTA from '../page-sections/Home/CTA';
+import FAQ from '../page-sections/Home/FAQ';
 import Hero from '../page-sections/Home/Hero';
 import Services from '../page-sections/Home/Services';
+import Team from '../page-sections/Home/Team';
 import Testimonials from '../page-sections/Home/Testimonials';
 
 const Home = () => {
@@ -17,10 +20,11 @@ const Home = () => {
             <Services />
             <About />
             <Testimonials />
-            {/* 
             <Team />
             <FAQ />
-            <CTA /> */}
+            <CTA />
+            {/* 
+             */}
         </>
     )
 }

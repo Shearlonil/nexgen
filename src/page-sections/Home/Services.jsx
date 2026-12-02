@@ -16,9 +16,9 @@ export default function Services() {
                     </Link>
                 </div>
 
-                <div className="row g-4 lg:g-5 g-xl-6 mb-4 lg:mb-6 mb-xl-8">
+                <div className="row g-4 mb-4">
                     {services.map((service) => (
-                        <div key={service.title} className="col-12 md:col-6 lg:col-4 flex-column">
+                        <div key={service.title} className="col-12 md:col-6 lg:col-4">
                             <div className="card w-100 custom-card fg-black h-100">
                                 <div className="card-body">
                                     <img src={service.image} alt={service.category} className="img-container w-100" loading="lazy" width="400" height="270" />
