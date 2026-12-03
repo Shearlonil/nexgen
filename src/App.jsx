@@ -6,6 +6,7 @@ import Footer from './components/Footer';
 import ScrollProgress from './components/ScrollProgress';
 import BackToTop from './components/BackToTop';
 import About from './routes/About';
+import Services from './routes/Services';
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -27,10 +28,12 @@ function App() {
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
-                {/* <Route path="/services" element={<ServicesPage />} />
+                <Route path="/services" element={<Services />} />
+                {/* 
                 <Route path="/contact" element={<ContactPage />} />
                 <Route path="/login" element={<SignIn />} />
-                <Route path="/signup" element={<SignUp />} /> */}
+                <Route path="/signup" element={<SignUp />} /> 
+                */}
             </Routes>
             <Footer />
             <BackToTop />

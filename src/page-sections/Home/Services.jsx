@@ -16,7 +16,7 @@ export default function Services() {
                     </Link>
                 </div>
 
-                <div className="row g-4 mb-4">
+                <div className="row g-10 mb-4">
                     {services.map((service) => (
                         <div key={service.title} className="col-12 md:col-6 lg:col-4">
                             <div className="card w-100 custom-card fg-black h-100">

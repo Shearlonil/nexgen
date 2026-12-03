@@ -7,7 +7,7 @@ const heroImages = [Images.heroImage1, Images.heroImage2, Images.heroImage3, Ima
 
 const Hero = () => {
     return (
-        <section className="min-dvh-100 d-flex align-items-center">
+        <section className="mt-12 d-flex align-items-center">{/* min-dvh-75 */}
             <div className="container">
                 <div className="row d-flex align-items-center">
                     {/* Content */}

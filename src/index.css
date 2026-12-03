@@ -63,6 +63,12 @@
     --radius-xl: 16px;
     --radius-full: 9999px;
 
+    .li-marker::marker {
+        color: #e63946;
+        font-weight: bold;
+        font-size: 1.2em;
+    }
+
     body {
         font-family: "Outfit", sans-serif;
         background: var(--color-white);
@@ -95,6 +101,12 @@
 
     .text-purple-600 {
         color: var(--color-primary-600);
+    }
+
+    .li-marker::marker {
+        color: var(--color-primary-600);
+        font-weight: bold;
+        /* font-size: 1.8em; */
     }
 
     /* Buttons with Fill Effect */

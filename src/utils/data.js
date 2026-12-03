@@ -2,6 +2,13 @@ import Images from "../assets/Images";
 
 const serviceImages = [Images.workplace_1, Images.workplace_2, Images.workplace_3, Images.workplace_4, Images.heroImage5];
 
+export const navLinks = [
+    { name: "Home", href: "/" },
+    { name: "Services", href: "/services" },
+    { name: "About", href: "/about" },
+    { name: "Contact", href: "/contact" },
+];
+
 export const services = [
     {
         category: "Wheels",
@@ -121,11 +128,4 @@ export const faqs = [
         question: "What payment methods do you accept?",
         answer: "We accept bank transfer, POS/debit cards, cash, and online payments. We also offer flexible payment plans for major repairs through our partnership with Nigerian financial institutions.",
     },
-];
-
-export const navLinks = [
-    { name: "Home", href: "/" },
-    { name: "Services", href: "/services" },
-    { name: "About", href: "/about" },
-    { name: "Contact", href: "/contact" },
 ];
