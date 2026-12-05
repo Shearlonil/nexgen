@@ -100,6 +100,15 @@ export const testimonials = [
     },
 ];
 
+export const whyChooseUs = [
+    "Certified Master Technicians",
+    "Dealer-Level Diagnostic Equipment",
+    "Genuine OEM or Equivalent Parts",
+    "24-Month / 24,000-Mile Warranty",
+    "Transparent Pricing - No Surprises",
+    "Same-Day Service Available",
+]
+
 export const team = [
     { name: "Oluwaseun Adebayo", role: "Founder & Lead Technician", image: Images.madam_ceo },
     { name: "Chidinma Okeke", role: "Service Manager", image: Images.heroImage2 },

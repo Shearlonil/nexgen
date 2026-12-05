@@ -1,7 +1,7 @@
 const Images = {
 	// Home page
 	logo: new URL("./Imgs/logo.png", import.meta.url).href,
-	logo_gct: new URL("./Imgs/logo-no-text.png", import.meta.url).href,
+	gct_logo: new URL("./Imgs/gct-logo-no-text.png", import.meta.url).href,
 	heroImage1: new URL("./Imgs/hero_1.jpg", import.meta.url).href,
 	heroImage2: new URL("./Imgs/hero_2.jpg", import.meta.url).href,
 	heroImage3: new URL("./Imgs/hero_3.jpg", import.meta.url).href,

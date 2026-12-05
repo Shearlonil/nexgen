@@ -1,15 +1,41 @@
-import react, { reactCompilerPreset } from '@vitejs/plugin-react'
-import babel from '@rolldown/plugin-babel'
-import { defineConfig } from 'vite'
+import { defineConfig, transformWithOxc } from 'vite';
+import react from '@vitejs/plugin-react-swc';
 
-// https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
-  plugins: [
-    react(),
-    babel({ presets: [reactCompilerPreset()] })
-  ],
+    /*  ref:
+        https://stackoverflow.com/questions/74620427/how-to-configure-vite-to-allow-jsx-syntax-in-js-files
+
+        in case of Module not found error, treating it as an external dependency, caused by:
+        import react from '@vitejs/plugin-react-swc';
+
+        install it
+        npm install -D @vitejs/plugin-react-swc
+    */
+    plugins: [
+        {
+            name: 'treat-js-files-as-jsx',
+            async transform(code, id) {
+                if (!id.match(/src\/.*\.js$/))  return null
+
+                // Use the exposed transform from vite, instead of directly
+                // transforming with esbuild
+                return transformWithOxc(code, id, {
+                    lang: 'jsx',
+                })
+            },
+        },
+        react(),
+    ],
+    server: {
+        historyApiFallback: true,
+    },
+
+    optimizeDeps: {
+        force: true,
+        esbuildOptions: {
+            loader: {
+                '.js': 'jsx',
+            },
+        },
+    },
 })

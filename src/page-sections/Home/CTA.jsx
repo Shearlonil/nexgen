@@ -11,7 +11,7 @@ export default function CTA() {
                 <p className="text-base fs-md mb-10 lg:mb-12 mx-auto fg-white">
                     Schedule your service today and see why thousands trust us with their vehicles.
                 </p>
-                <Link to="/contact">
+                <Link to="/service-booking">
                     <BubbleButton variant="primary-inverted" className="fw-bolder">
                         Book Appointment
                     </BubbleButton>

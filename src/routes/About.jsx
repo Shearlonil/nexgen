@@ -64,7 +64,7 @@ const About = () => {
                         </div>
                     </div>
 
-                    <Link to="/contact">
+                    <Link to="/service-booking">
                         <BubbleButton variant="primary">Get In Touch</BubbleButton>
                     </Link>
                 </div>
@@ -143,7 +143,7 @@ const About = () => {
                 <p className="text-gray-600 text-base lg:text-lg mb-8">
                     Schedule your service today and see why thousands trust us with their vehicles.
                 </p>
-                <Link to="/contact">
+                <Link to="/service-booking">
                     <BubbleButton variant="primary">Book Appointment</BubbleButton>
                 </Link>
             </div>

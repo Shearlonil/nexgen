@@ -1,7 +1,7 @@
 import SEO from "../components/SEO";
 import { Link } from "react-router-dom";
 import BubbleButton from "../components/BubbleButton";
-import { services } from "../utils/data";
+import { services, whyChooseUs } from "../utils/data";
 
 const Services = () => {
     return (
@@ -26,9 +26,10 @@ const Services = () => {
                         Our certified technicians use dealer-level diagnostic equipment and genuine OEM parts
                         to ensure your vehicle receives the best possible care.
                     </p>
+                    <h6 className="fs-md text-purple-600">Our Services Include but not limited to:</h6>
                 </div>
 
-                <div className="row g-10 mb-12 mt-12">
+                <div className="row g-10 mt-12" style={{ marginBottom: "100px" }}>
                     {services.map((service) => (
                         <div key={service.title} className="col-12 md:col-6 lg:col-4">
                             <div className="card w-100 custom-card fg-black h-100">
@@ -41,7 +42,7 @@ const Services = () => {
                                     <p className="fs-sm mb-6 fw-lighter flex-grow-1">
                                         {service.description}
                                     </p>
-                                    <Link to="/contact">
+                                    <Link to="/service-booking">
                                         <BubbleButton variant="primary" className="w-100">Book Now</BubbleButton>
                                     </Link>
                                 </div>
@@ -50,19 +51,12 @@ const Services = () => {
                     ))}
                 </div>
 
-                <div className="border-top border-light pt-3 lg:pt-4 xl:pt-5">
-                    <div className="row g-4">
+                <div className="border-top lg:pt-4 xl:pt-5">
+                    <div className="row g-4 mt-10">
                         <div className="col-12 md:col-6">
                             <h2 className="fs-3 lg:fs-1 fs-xl-xl fs-xxl-3xl fw-semibold mb-3">Why Choose Us</h2>
                             <ul className="space-y-3">
-                                {[
-                                    "Certified Master Technicians",
-                                    "Dealer-Level Diagnostic Equipment",
-                                    "Genuine OEM or Equivalent Parts",
-                                    "24-Month / 24,000-Mile Warranty",
-                                    "Transparent Pricing - No Surprises",
-                                    "Same-Day Service Available",
-                                ].map((item) => (
+                                {whyChooseUs.map((item) => (
                                     <li key={item} className="li-marker">
                                         {/* <div className="bg-purple-600 rounded-circle mt-1" /> */}
                                         <span className="text-body-secondary fs-6 lg:fs-base">{item}</span>
@@ -72,11 +66,11 @@ const Services = () => {
                         </div>
                         <div className="col-12 md:col-6">
                             <h2 className="fs-3 lg:fs-1 fs-xl-xl fs-xxl-3xl fw-semibold mb-3">Our Promise</h2>
-                            <p className="text-body-secondary fs-6 lg:fs-base mb-3 lh-base">
+                            <p className="fs-sm mb-6 fw-lighter">
                                 We stand behind every repair with our comprehensive warranty and satisfaction guarantee.
                                 If you're not completely satisfied with our work, we'll make it right - no questions asked.
                             </p>
-                            <p className="text-body-secondary fs-6 lg:fs-base lh-base">
+                            <p className="fs-sm mb-6 fw-lighter">
                                 Our commitment to transparency means you'll always know what needs to be done, why it's
                                 necessary, and how much it will cost before we begin any work.
                             </p>
@@ -84,10 +78,10 @@ const Services = () => {
                     </div>
                 </div>
 
-                <div className="mt-3 mt-lg-4 mt-xl-5 text-center">
+                <div className="mt-3 mb-12 lg:mt-4 xl:mt-5 text-center">
                     <p className="text-body-secondary fs-5 lg:fs-lg mb-3">Need something else?</p>
-                    <Link to="/contact">
-                        <BubbleButton variant="primary">Contact Us</BubbleButton>
+                    <Link to="/service-booking">
+                        <BubbleButton variant="primary">Book Now</BubbleButton>
                     </Link>
                 </div>
             </div>

@@ -14,6 +14,8 @@
     --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
     --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
     --mono: ui-monospace, Consolas, monospace;
+    --page-header-white: #f0f5f8;
+    --page-header-rgb: 46, 184, 110;
 
     font: 18px/145% var(--sans);
     letter-spacing: 0.18px;
@@ -39,7 +41,9 @@
     
     /* Primary - Purple */
     --color-primary: #7c3aed;
+    --color-primary-rgb: 124, 58, 237;
     --color-primary-600: #9333ea;
+    --color-primary-600-rgb: 147, 51, 234;
     --color-primary-dark: #6d28d9;
     --color-primary-light: #8b5cf6;
     
@@ -101,6 +105,14 @@
 
     .text-purple-600 {
         color: var(--color-primary-600);
+    }
+
+    .text-dark {
+        color: black;
+    }
+
+    .text-white {
+        color: white;
     }
 
     .li-marker::marker {
@@ -224,6 +236,22 @@
             gap: 16px;
         }
     }
+
+    /* ===== Page Headers ===== */
+    .page-header {
+        background: linear-gradient(135deg, rgba(var(--page-header-rgb), 0.08), var(--page-header-white));
+        padding: 60px 0 60px;
+        text-align: center;
+    }
+    .page-header h1 {
+        font-size: 2.8rem;
+        margin-bottom: 0.75rem;
+    }
+    .page-header .breadcrumb {
+        justify-content: center;
+        margin-bottom: 0;
+    }
+    .page-header .breadcrumb a { color: var(--color-primary); }
 
     /* Scroll Progress */
     .scroll-progress {
@@ -511,6 +539,18 @@
         border: 1px solid var(--color-border);
         border-radius: var(--radius-lg);
         overflow: hidden;
+    }
+
+    .card-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(var(--color-primary-rgb), 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 1rem;
+        color: var(--color-primary);
     }
 
     /* Image Container - No zoom effect */

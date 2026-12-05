@@ -9,9 +9,9 @@ export default function Services() {
                 <div className="d-flex flex-column md:flex-row md:align-items-end md:justify-content-between gap-3 lg:gap-4 xl:gap-6 mb-4 lg:mb-6 xl:mb-8">
                     <div>
                         <div className="section-badge">What We Do</div>
-                        <h2 className="section-title">Services</h2>
+                        <h6 className="fs-lg fw-semibold mb-3">Our Services Include but not limited to:</h6>
                     </div>
-                    <Link to="/contact">
+                    <Link to="/contact" className="sm:d-none md:d-block d-none">
                         <BubbleButton variant="primary">Book a Service</BubbleButton>
                     </Link>
                 </div>
@@ -29,7 +29,7 @@ export default function Services() {
                                     <p className="fs-sm mb-6 fw-lighter flex-grow-1">
                                         {service.description}
                                     </p>
-                                    <Link to="/contact">
+                                    <Link to="/service-booking">
                                         <BubbleButton variant="primary" className="w-100">Book Now</BubbleButton>
                                     </Link>
                                 </div>

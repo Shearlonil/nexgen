@@ -17,7 +17,7 @@ const Hero = () => {
                         <h1 className="section-title mb-4 lg:mb-6">
                             Premium Auto
                             <br />
-                            <span className="text-purple-600">Care & Service</span>
+                            <span className="text-purple-600">Care & Services</span>
                         </h1>
 
                         <p className="mb-6 lg:mb-8">
@@ -26,7 +26,7 @@ const Hero = () => {
                         </p>
 
                         <div className="d-flex flex-wrap gap-3 lg:gap-4 xl:gap-6 mb-8 lg:mb-12">
-                            <Link to="/contact">
+                            <Link to="/service-booking">
                                 <BubbleButton variant="primary">Book Service</BubbleButton>
                             </Link>
                             <Link to="/services">

@@ -43,11 +43,11 @@ const NavBar = () => {
                 <Link to="/">
                     <img src={Images.logo} alt="Logo" width={"100px"} height={"60px"} />
                 </Link>
-                <button onClick={() => setIsOpen(true)} className="btn-icon navbar-toggler fg-black" type="button" aria-controls="navbarDrawer" aria-label="Toggle navigation">
-                    <span className="navbar-toggler-icon" aria-hidden="true"></span>
+                <button onClick={() => setIsOpen(true)} className="btn-icon navbar-toggler" type="button" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+                    <span className="navbar-toggler-icon text-dark" aria-hidden="true"></span>
                 </button>
                 <dialog ref={drawerRef} className="drawer drawer-end bg-white fg-black" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
-                    <div className="drawer-header">
+                    <div className="drawer-header d-flex justify-content-between">
                         <h5 className="drawer-title" id="navbarDrawerLabel">Menu</h5>
                         <button type="button" className="btn-close fg-black" data-bs-dismiss="drawer" aria-label="Close"></button>
                     </div>
@@ -61,7 +61,7 @@ const NavBar = () => {
                                         className={`nav-link fs-xs font-medium fg-black transition-colors ${
                                         location.pathname === link.href
                                             ? "text-purple-dark fw-bold"
-                                            : "text-gray hover:text-purple"
+                                            : "text-dark hover:text-purple"
                                         }`}
                                     >
                                         {link.name}
@@ -72,7 +72,7 @@ const NavBar = () => {
                         <div className="d-flex nav-buttons align-items-center gap-4 mb-4">
                             <Link
                                 to="/login"
-                                className="nav-link login-button py-3 px-6 border-2 rounded-full hover:bg-gray-50 transition-colors sm:w-100"
+                                className="nav-link login-button py-3 px-6 border-2 text-dark rounded-full hover:bg-gray-50 transition-colors sm:w-100"
                                 onClick={() => setIsOpen(false)}
                             >
                                 Login
