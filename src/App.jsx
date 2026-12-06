@@ -1,5 +1,7 @@
 import { useEffect } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
+import { ToastContainer } from 'react-toastify';
+
 import NavBar from './components/NavBar';
 import Home from './routes/Home';
 import Footer from './components/Footer';
@@ -9,6 +11,7 @@ import About from './routes/About';
 import Services from './routes/Services';
 import ServiceBooking from './routes/ServiceBooking';
 import Contact from './routes/Contact';
+import NotFound from './routes/NotFound';
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -33,6 +36,7 @@ function App() {
                 <Route path="/services" element={<Services />} />
                 <Route path="/service-booking" element={<ServiceBooking />} />
                 <Route path="/contact" element={<Contact />} />
+                <Route path="*" element={<NotFound />} />
                 {/* 
                 <Route path="/login" element={<SignIn />} />
                 <Route path="/signup" element={<SignUp />} /> 
@@ -40,6 +44,7 @@ function App() {
             </Routes>
             <Footer />
             <BackToTop />
+			<ToastContainer />
         </>
     )
 }

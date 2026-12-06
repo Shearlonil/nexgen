@@ -21,6 +21,11 @@ const Images = {
 	workplace_5: new URL("./Imgs/workplace_5.jpg", import.meta.url).href,
 	workplace_6: new URL("./Imgs/workplace_6.jpg", import.meta.url).href,
 	workplace_7: new URL("./Imgs/workplace_7.jpg", import.meta.url).href,
+
+    ////////////// SVGs
+    users: new URL("./svg/users-svgrepo-com.svg", import.meta.url).href,
+    organization_one: new URL("./svg/organization-chart-svgrepo-com.svg", import.meta.url).href,
+    organization_two: new URL("./svg/hierarchical-structure-team-svgrepo-com.svg", import.meta.url).href,
 };
 
 export default Images;

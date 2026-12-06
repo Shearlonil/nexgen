@@ -138,3 +138,54 @@ export const faqs = [
         answer: "We accept bank transfer, POS/debit cards, cash, and online payments. We also offer flexible payment plans for major repairs through our partnership with Nigerian financial institutions.",
     },
 ];
+
+export const unRegClientServiceBooking = [
+    {
+        title: "What You Represent",
+        info: "An Individual Or An Organization",
+        status: "In-progress" //Pending, In-progress, Complete
+    },
+    {
+        title: "Client Profile Setup",
+        info: "Provide your complete information",
+        status: "Pending"
+    },
+    {
+        title: "Car Profile Setup",
+        info: "Provide your vehicle information",
+        status: "Pending"
+    },
+    {
+        title: "Service Required",
+        info: "Select Required Service",
+        status: "Pending"
+    },
+    {
+        title: "Review and confirm",
+        info: "Check all details before proceeding",
+        status: "Pending"
+    },
+    {
+        title: "Finish onboarding",
+        info: "Get started with our services",
+        status: "Pending"
+    },
+];
+
+export const regClientServiceBooking = [
+    {
+        title: "Car Profile Setup",
+        info: "Provide your vehicle information",
+        status: "In-progress"
+    },
+    {
+        title: "Service Required",
+        info: "Select Required Service",
+        status: "Pending"
+    },
+    {
+        title: "Review and confirm",
+        info: "Check all details before proceeding",
+        status: "Pending"
+    },
+];
