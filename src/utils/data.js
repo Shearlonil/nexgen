@@ -11,36 +11,42 @@ export const navLinks = [
 
 export const services = [
     {
+        id: 1,
         category: "Wheels",
         title: "Tire & Alignment Services",
         description: "Precision wheel alignment and balancing services with premium tire brands.",
         image: Images.workplace_7,
     },
     {
+        id: 2,
         category: "Engine",
         title: "Complete Engine Services",
         description: "From routine tune-ups to complete rebuilds, our certified technicians handle all engine repairs.",
         image: Images.workplace_3,
     },
     {
+        id: 3,
         category: "Brakes",
         title: "Professional Brake Services",
         description: "Complete brake inspections, pad replacement, rotor resurfacing, and full brake system overhauls.",
         image: Images.workplace_2,
     },
     {
+        id: 4,
         category: "Maintenance",
         title: "Oil & Lube Service",
         description: "Premium oil change service with complimentary multi-point inspection.",
         image: Images.workplace_6,
     },
     {
+        id: 5,
         category: "CNG",
         title: "CNG System Services",
         description: "Specialized maintenance and repair for Compressed Natural Gas systems in vehicles.",
         image: Images.workplace_5,
     },
     {
+        id: 6,
         category: "Diagnostics",
         title: "Computer Diagnostic Analysis",
         description: "State-of-the-art equipment reads your vehicle's computer systems to pinpoint issues with precision.",
@@ -141,31 +147,37 @@ export const faqs = [
 
 export const unRegClientServiceBooking = [
     {
+        id: 1,
         title: "What You Represent",
         info: "An Individual Or An Organization",
         status: "In-progress" //Pending, In-progress, Complete
     },
     {
+        id: 2,
         title: "Client Profile Setup",
         info: "Provide your complete information",
         status: "Pending"
     },
     {
+        id: 3,
         title: "Car Profile Setup",
         info: "Provide your vehicle information",
         status: "Pending"
     },
     {
+        id: 4,
         title: "Service Required",
         info: "Select Required Service",
         status: "Pending"
     },
     {
+        id: 5,
         title: "Review and confirm",
         info: "Check all details before proceeding",
         status: "Pending"
     },
     {
+        id: 6,
         title: "Finish onboarding",
         info: "Get started with our services",
         status: "Pending"
@@ -174,18 +186,32 @@ export const unRegClientServiceBooking = [
 
 export const regClientServiceBooking = [
     {
+        id: 1,
         title: "Car Profile Setup",
         info: "Provide your vehicle information",
         status: "In-progress"
     },
     {
+        id: 2,
         title: "Service Required",
         info: "Select Required Service",
         status: "Pending"
     },
     {
+        id: 3,
         title: "Review and confirm",
         info: "Check all details before proceeding",
         status: "Pending"
     },
 ];
+
+export const carSearchTypeOptions = [
+    {
+		label: 'VIN',
+		value: 'vin'
+	},
+	{
+		label: 'Registration Number',
+		value: 'reg_no'
+	}
+]

@@ -87,7 +87,7 @@ const NavBar = () => {
                             <button type="button" className="btn-close fg-black" data-bs-dismiss="drawer" aria-label="Close"></button>
                         </div>
                         <div className="drawer-body mb-2 md:mb-0">
-                            <ul className="nav navbar-nav md:me-auto md:ms-auto">
+                            <ul className="nav navbar-nav md:me-auto lg:ms-auto">
                                 {navLinks.map((link) => (
                                     <span className="nav-item" key={link.name}>
                                         <Link
@@ -113,7 +113,7 @@ const NavBar = () => {
                                 </Link>}
                                 {!user && <Link
                                     to="/login"
-                                    className="nav-link login-button py-3 px-6 border-2 text-dark rounded-full hover:bg-gray-50 transition-colors sm:w-100"
+                                    className="nav-link login-button py-3 px-6"
                                     onClick={() => setIsOpen(false)}
                                 >
                                     Login

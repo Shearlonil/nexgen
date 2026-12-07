@@ -1,10 +1,8 @@
-import React from "react";
-
 const ErrorMessage = ({ source }) => {
 	return (
 		<>
 			{source && (
-				<span className="text-danger animate__animated animate__headShake animate__repeat-2 fs-6">
+				<span className="fg-danger animate__animated animate__headShake animate__repeat-2 fs-6">
 					{source.message}
 				</span>
 			)}

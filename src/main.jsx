@@ -2,9 +2,10 @@ import { StrictMode } from 'react'
 import { BrowserRouter } from 'react-router-dom';
 import { createRoot } from 'react-dom/client'
 
-import "bootstrap/dist/css/bootstrap.min.css";
 import 'react-toastify/dist/ReactToastify.css';
 import 'rsuite/dist/rsuite-no-reset.min.css';
+// import 'rsuite/dist/rsuite.min.css';
+import "bootstrap/dist/css/bootstrap.min.css";
 import 'react-loading-skeleton/dist/skeleton.css';
 import './index.css'
 
